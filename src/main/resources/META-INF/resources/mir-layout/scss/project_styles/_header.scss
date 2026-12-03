@@ -63,19 +63,35 @@
   }
 
   #options_nav_box {
-    width: 100%;
-    margin-top: 20px;
+    display: contents;
+
+    nav {
+      order: -1;
+      width: 100%;
+      padding: 0;
+    }
+
+    .project-box {
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .navbar-nav {
+      flex-direction: row;
+      gap: 1rem;
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      right: 0;
+      left: auto;
+    }
   }
 
   #project_logo_box img,
   .project-box__logo {
     max-width: 100%;
     height: auto;
-  }
-
-  #options_nav_box .navbar-nav {
-    flex-direction: row;
-    gap: 1rem;
   }
 }
 
