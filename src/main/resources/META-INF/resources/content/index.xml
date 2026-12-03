@@ -8,26 +8,30 @@
     <h1>Publikationsserver der HSBI</h1>
 
     <p>
-      Der Publikationsserver der Hochschule Bielefeld macht als institutionelles Repositorium der Hochschule die
-      wissenschaftlichen Veröffentlichungen ihrer Angehörigen sichtbar. Er wird von der Hochschulbibliothek in
-      Kooperation mit der Datenverarbeitungszentrale angheboten und stellt einen wichtigen Baustein der Unterstützung 
-      von Open Access dar, des freien Zugangs zu wissenschaftlicher Information. Die Hochschule Bielefeld beschloss 
-      2018 eine <a href="https://www.hsbi.de/open-access/policy">Open-Access-Policy </a> 
-      und empfiehlt allen Autor*innen der Hochschule, eine Kopie ihrer Publikationen auf dem 
-      Publikationsserver der Hochschule Bielefeld bereitzustellen, sofern das Urheberrecht und die jeweiligen Verlagsverträge
-      dies gestatten. Die Publikationen werden über das Forschungsinformationssystem der HSBI erfasst und auf den 
-      Publikationsserver übertragen.
+      Der Publikationsserver der Hochschule Bielefeld ist das institutionelle Repositorium der Hochschule und macht
+      die wissenschaftlichen Veröffentlichungen unserer Angehörigen sichtbar. Betrieb und Support erfolgen durch die
+      Hochschulbibliothek in Kooperation mit der Verbundzentrale des Gemeinsamen Bibliotheksverbunds (VZG). Er ist
+      ein zentraler Baustein der Open-Access-Strategie der Hochschule und trägt dazu bei, wissenschaftliche Informationen
+      frei zugänglich zu machen. Die Hochschule Bielefeld beschloss 2018 eine
+      <a href="https://www.hsbi.de/open-access/policy">Open-Access-Policy</a> und empfiehlt allen Autorinnen und Autoren
+      der HSBI, ihre Publikationen auf dem Publikationsserver bereitzustellen oder dort zu veröffentlichen, sofern das
+      Urheberrecht und die jeweiligen Verlagsverträge dies gestatten.
+    </p>
+    <p>
+      Die Publikationen werden im <a href="https://hsbi.cris.nrw/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces"
+      >Forschungsinformationssystem (FIS)</a> der HSBI erfasst und anschließend auf den Publikationsserver übertragen.
+      Für die Erfassung von Publikationen im FIS finden Sie Informationen und Anleitungen im FIS-Informationsbereich.
+      Bei Fragen wenden Sie sich an das FIS-Team <span class="madress">fis [at] hsbi.de</span>.
     </p>
     <p>   
-      Bei Fragen zum Thema Open Access oder zum Publikationsserver nehmen Sie mit dem 
-      <a href="https://www.hsbi.de/open-access/open-access-serviceteam">Open-Access-Serviceteam </a> 
-      unter <span class="madress">open [at] hsbi.de</span> Kontakt auf.
-      
-    </p>
-
-    
+      Der Publikationsserver der Hochschule Bielefeld bietet die Möglichkeit
+      <a href="https://www.hsbi.de/open-access/zweitveroeffentlichungsservice">Zweitveröffentlichungen</a> (Green Open
+      Access) bereitzustellen. Bei Fragen zum Open-Access-Publizieren wenden Sie sich an das
+      <a href="https://www.hsbi.de/open-access/open-access-serviceteam">Open-Access-Serviceteam</a> unter
+      <span class="madress">open [at] hsbi.de</span>
+    </p>    
   </section>
   <meta>
-    <log date="2025-04-29" time="13:03" labelPath=" » Start" lastEditor="administrator" />
+    <log date="2026-12-03" time="16:44" labelPath=" » Start" lastEditor="administrator" />
   </meta>
 </MyCoReWebPage>

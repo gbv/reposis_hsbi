@@ -64,8 +64,8 @@
       <label xml:lang="en">Institutions</label>
     </item>
     <item href="/content/browse/genres.xml" type="intern">
-      <label xml:lang="de">Publikationstyp</label>
-      <label xml:lang="en">Genres</label>
+      <label xml:lang="de">Publikationstypen</label>
+      <label xml:lang="en">Publication Types</label>
     </item>
     <item href="/content/browse/sdnb.xml" type="intern">
       <label xml:lang="de">Sachgruppen</label>
@@ -91,11 +91,11 @@
         <label xml:lang="de">Publizieren (Admin)</label>
         <label xml:lang="en">Publish (admin)</label>
     </item>
-    <item href="/content/publish/guidelines.xml" type="intern">
+    <item href="https://www.hsbi.de/open-access/publikationsserver" type="extern">
       <label xml:lang="de">Leitlinie</label>
       <label xml:lang="en">Guideline</label>
     </item>
-    <item href="/content/publish/contract.xml" type="intern">
+    <item href="https://www.hsbi.de/open-access/publikationsserver" type="extern">
       <label xml:lang="de">Autor:innenvereinbarung</label>
       <label xml:lang="en">Contract for authors</label>
     </item>
