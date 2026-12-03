@@ -54,6 +54,29 @@
 // Medium devices (tablets, less than 992px)
 @include media-breakpoint-down(lg) {
   // md and lower
+  #header_box {
+    flex-wrap: wrap;
+  }
+
+  #project_logo_box {
+    max-width: 100%;
+  }
+
+  #options_nav_box {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  #project_logo_box img,
+  .project-box__logo {
+    max-width: 100%;
+    height: auto;
+  }
+
+  #options_nav_box .navbar-nav {
+    flex-direction: row;
+    gap: 1rem;
+  }
 }
 
 // Small devices (landscape phones, less than 768px)
@@ -64,4 +87,10 @@
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .project-box__name {
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    font-size: 18px;
+  }
 }
