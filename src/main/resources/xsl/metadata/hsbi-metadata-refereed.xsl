@@ -111,7 +111,7 @@
                 </tbody>
               </table>
             </div>
-            <a id="hsbiRefereedPopover" class="personPopover ml-1"
+            <a id="hsbiRefereedPopover" class="personPopover ms-1"
                title="{i18n:translate('component.mods.metaData.dictionary.refereed')}">
               <span class="fa fa-info-circle"/>
             </a>
@@ -132,7 +132,7 @@
     <xsl:if test="$always or $title != '' or $genre != ''">
       <tr>
         <xsl:if test="$hsbi.refereed/@level = $level">
-          <xsl:attribute name="class">font-weight-bold</xsl:attribute>
+          <xsl:attribute name="class">fw-bold</xsl:attribute>
         </xsl:if>
         <td><xsl:value-of select="$title"/></td>
         <td>
