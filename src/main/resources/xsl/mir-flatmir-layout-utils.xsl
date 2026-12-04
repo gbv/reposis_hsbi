@@ -86,7 +86,7 @@
 
             <form
               action="{$WebApplicationBaseURL}servlets/solr/find"
-              class="searchfield_box d-flex"
+              class="searchfield_box d-flex my-2 my-sm-0"
               role="search">
               <!-- Check if 'initialCondQuery' exists and extract its value if it does -->
               <xsl:variable name="initialCondQuery" select="/response/lst[@name='responseHeader']/lst[@name='params']/str[@name='initialCondQuery']" />
@@ -94,7 +94,7 @@
               <input
                 name="condQuery"
                 placeholder="{i18n:translate('mir.navsearch.placeholder')}"
-                class="form-control me-sm-2 search-query"
+                class="form-control me-2 search-query"
                 id="searchInput"
                 type="text"
                 aria-label="Search" />
@@ -121,7 +121,7 @@
                 </xsl:when>
               </xsl:choose>
 
-              <button type="submit" class="btn btn-primary my-2 my-sm-0">
+              <button type="submit" class="btn btn-primary">
                 <i class="fas fa-search"></i>
               </button>
             </form>

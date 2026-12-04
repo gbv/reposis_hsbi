@@ -24,8 +24,7 @@
         "facet.field": [
           "mods.genre",
           "worldReadableComplete",
-          "mods.refereed",
-          "mods.refereed.public"
+          "mods.refereed"
         ],
         "facet.mincount": "1"
       },
@@ -50,8 +49,7 @@
         "facet": "true",
         "facet.field": [
           "mods.genre",
-          "mods.refereed",
-          "mods.refereed.public"
+          "mods.refereed"
         ],
         "facet.mincount": "1"
       }

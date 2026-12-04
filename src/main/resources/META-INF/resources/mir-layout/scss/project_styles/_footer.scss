@@ -35,6 +35,7 @@
 
   .internal_links {
     display: flex;
+    flex-wrap: wrap;
     border-top: 1px solid black;
     padding-top: 1.25rem;
     margin-bottom: 1rem;
@@ -72,4 +73,8 @@
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .project_logo_box--footer img {
+    max-width: 100%;
+    height: auto;
+  }
 }
