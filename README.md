@@ -3,7 +3,7 @@
 [MIR](https://github.com/MyCoRe-Org/mir) plugin with project-specific customizations
 for the publication server of Hochschule Bielefeld (HSBI).
 
-Compatible with **MIR 2025.06.x**.
+Compatible with **MIR 2025.12.x**.
 
 ## Installation
 
