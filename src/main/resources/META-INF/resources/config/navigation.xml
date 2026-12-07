@@ -91,11 +91,11 @@
         <label xml:lang="de">Publizieren (Admin)</label>
         <label xml:lang="en">Publish (admin)</label>
     </item>
-    <item href="https://www.hsbi.de/open-access/publikationsserver" type="extern">
+    <item href="https://www.hsbi.de/open-access/publikationsserver" type="extern" target="_blank">
       <label xml:lang="de">Leitlinie</label>
       <label xml:lang="en">Guideline</label>
     </item>
-    <item href="https://www.hsbi.de/open-access/publikationsserver" type="extern">
+    <item href="https://www.hsbi.de/open-access/publikationsserver" type="extern" target="_blank">
       <label xml:lang="de">Autor:innenvereinbarung</label>
       <label xml:lang="en">Contract for authors</label>
     </item>
