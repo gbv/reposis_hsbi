@@ -4,7 +4,7 @@
 
   <!-- ========== extend editor-genres.xed ========== -->
   <xed:modify ref="admin.fields">
-    <xed:include ref="digibib.ddc.repeat"                after="sdnb.repeat" />
+    <xed:include ref="rep.ddc.repeat" after="sdnb.repeat" />
     <xed:remove  ref="sdnb.repeat" />
     <xed:include ref="rep.extension.refereed"            before="related.item.search.of.all.items"/>
     <xed:remove ref="related.item.other.search.of.all.items" />
@@ -13,30 +13,6 @@
   <xed:modify ref="cleanup-rules">
     <xed:include  ref="rep.refereed.cleanup-rules"/>
   </xed:modify>
-
-  <xed:template id="digibib.ddc.repeat">
-    <xed:repeat xpath="mods:classification[@authority='ddc'][@displayLabel='ddc']" min="1" max="10" method="build">
-      <div class="mir-form-group row required {$xed-validation-marker}">
-        <label class="col-md-3 col-form-label text-end form-label">
-          <xed:output i18n="editor.search.digibib.ddc" />
-          :
-        </label>
-        <div class="col-md-6">
-          <div class="controls">
-            <select class="form-control form-control-inline form-select">
-              <option value="">
-                <xed:output i18n="mir.select" />
-              </option>
-              <xed:include uri="xslStyle:items2options:classification:editor:-1:children:DDC" />
-            </select>
-          </div>
-        </div>
-        <mir:help-pmud help-text="{i18n:digibib.help.ddc}" pmud="true" />
-      </div>
-    </xed:repeat>
-    <xed:validate xpath="//mods:mods/mods:classification[@authority='ddc'][@displayLabel='ddc']" required="true" i18n="digibib.validation.ddc"
-      display="global" />
-  </xed:template>
   
 </xed:template>
 
