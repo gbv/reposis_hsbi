@@ -7,6 +7,7 @@
     <xed:include ref="digibib.ddc.repeat"                after="sdnb.repeat" />
     <xed:remove  ref="sdnb.repeat" />
     <xed:include ref="rep.extension.refereed"            before="related.item.search.of.all.items"/>
+    <xed:remove ref="related.item.other.search.of.all.items" />
   </xed:modify>
   
   <xed:modify ref="cleanup-rules">
