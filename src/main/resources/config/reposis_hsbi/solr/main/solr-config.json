@@ -49,6 +49,7 @@
         "facet": "true",
         "facet.field": [
           "mods.genre",
+          "worldReadableComplete",
           "mods.refereed"
         ],
         "facet.mincount": "1"
