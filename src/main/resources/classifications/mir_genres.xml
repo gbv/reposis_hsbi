@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mycoreclass xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="MCRClassification.xsd" ID="mir_genres">
+  <label xml:lang="de" text="Genre" description="Liste der Publikationsarten" />
+  <label xml:lang="en" text="genre" description="A list of publication types" />
+  <label xml:lang="x-uri" text="https://publikationsserver.hsbi.de/api/v2/classifications/mir_genres" />
+  <categories>
+    <category ID="scientific_slides">
+      <label xml:lang="de" text="Wissenschaftliche Vortragfolien" />
+      <label xml:lang="en" text="scientific presentation slides" />
+    </category>
+    <category ID="abstract">
+      <label xml:lang="de" text="Meeting Abstract" />
+      <label xml:lang="en" text="Meeting Abstract" />
+    </category>
+    <category ID="article">
+      <label xml:lang="de" text="Artikel / Aufsatz" />
+      <label xml:lang="en" text="Article / Chapter" />
+      <label xml:lang="it" text="Articolo / Saggio" />
+      <label xml:lang="x-hosts" text="journal newspaper collection festschrift proceedings standalone" />
+      <label xml:lang="x-mapping" text="marcgt:article diniPublType2022:Article schemaOrg:ScholarlyArticle" />
+    </category>
+    <category ID="contribution">
+      <label xml:lang="de" text="Beitrag" />
+      <label xml:lang="en" text="Contribution" />
+      <label xml:lang="x-hosts" text="proceeding collection standalone " />
+    </category>
+    <category ID="blog_entry">
+      <label xml:lang="de" text="Blog-Eintrag" />
+      <label xml:lang="en" text="Blog entry" />
+      <label xml:lang="it" text="Entrata nel blog" />
+      <label xml:lang="x-hosts" text="blog" />
+      <label xml:lang="x-mapping" text="marcgt:article diniPublType2022:PartOfADynamicWebRessource schemaOrg:BlogPosting" />
+    </category>
+    <category ID="research_results">
+      <label xml:lang="de" text="Arbeitspapier/Forschungsbericht" />
+      <label xml:lang="en" text="Working Paper/Research Results" />
+      <label xml:lang="x-hosts" text="standalone" />
+      <label xml:lang="x-mapping" text="marcgt:reporting diniPublType2022:Report schemaOrg:Report" />
+    </category>
+    <category ID="artistic_design_based_work">
+      <label xml:lang="de" text="Künstlerisches/Gestalterisches Werk" />
+      <label xml:lang="en" text="artistic/design-based work" />
+    </category>
+    <category ID="artistic_design_based_research">
+      <label xml:lang="de" text="Künstlerische/Gestalterische Forschung" />
+      <label xml:lang="en" text="artistic/design-based research" />
+    </category>
+    <category ID="integ_res">
+      <label xml:lang="de" text="Integrierende Resource" />
+      <label xml:lang="en" text="Integrating resources" />
+      <category ID="blog">
+        <label xml:lang="de" text="Blog" />
+        <label xml:lang="en" text="Blog" />
+        <label xml:lang="it" text="Blog" />
+        <label xml:lang="x-hosts" text="standalone" />
+        <label xml:lang="x-mapping" text="marcgt:web_site diniPublType2022:DynamicWebRessource schemaOrg:Blog" />
+      </category>
+      <category ID="looseleaf_service">
+        <label xml:lang="de" text="Loseblattsammlung" />
+        <label xml:lang="en" text="Looseleaf service" />
+        <label xml:lang="x-hosts" text="standalone" />
+      </category>
+      <category ID="website">
+        <label xml:lang="de" text="Webauftritt" />
+        <label xml:lang="en" text="Website" />
+      </category>
+    </category>
+    <category ID="grouping">
+      <label xml:lang="de" text="Gruppierung" />
+      <label xml:lang="en" text="Grouping" />
+      <label xml:lang="it" text="Raggruppamento" />
+      <label xml:lang="x-hosts" text="standalone" />
+    </category>
+    <category ID="thesis">
+      <label xml:lang="de" text="Hochschulschriften" />
+      <label xml:lang="en" text="Thesis" />
+      <label xml:lang="it" text="Tesi universitaria" />
+      <label xml:lang="x-group" text="true" />
+      <label xml:lang="x-hosts" text="series standalone" />
+      <label xml:lang="x-mapping" text="marcgt:thesis schemaOrg:Thesis XMetaDissPlusThesisLevel:other" />
+      <category ID="exam">
+        <label xml:lang="de" text="Staatsexamensarbeit" />
+        <label xml:lang="en" text="Exam" />
+        <label xml:lang="it" text="Esame" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:MasterThesis schemaOrg:Thesis XMetaDissPlusThesisLevel:Staatsexamen" />
+      </category>
+      <category ID="dissertation">
+        <label xml:lang="de" text="Dissertation" />
+        <label xml:lang="en" text="Dissertation" />
+        <label xml:lang="it" text="Tesi di Dottorato di ricerca" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:PhDThesis schemaOrg:Thesis XMetaDissPlusThesisLevel:thesis.doctoral" />
+      </category>
+      <category ID="habilitation">
+        <label xml:lang="de" text="Habilitation" />
+        <label xml:lang="en" text="Habilitation" />
+        <label xml:lang="it" text="Tesi di abilitazione alla libera docenza" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:Habilitation schemaOrg:Thesis XMetaDissPlusThesisLevel:thesis.habilitation" />
+      </category>
+      <category ID="diploma_thesis">
+        <label xml:lang="de" text="Diplomarbeit" />
+        <label xml:lang="en" text="Diploma thesis" />
+        <label xml:lang="it" text="Tesi di diploma" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:MasterThesis schemaOrg:Thesis XMetaDissPlusThesisLevel:Diplom" />
+      </category>
+      <category ID="master_thesis">
+        <label xml:lang="de" text="Abschlussarbeit (Master)" />
+        <label xml:lang="en" text="Master thesis" />
+        <label xml:lang="it" text="Tesi di specializzazione" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:MasterThesis schemaOrg:Thesis XMetaDissPlusThesisLevel:master" />
+      </category>
+      <category ID="bachelor_thesis">
+        <label xml:lang="de" text="Abschlussarbeit (Bachelor)" />
+        <label xml:lang="en" text="Bachelor thesis" />
+        <label xml:lang="it" text="Tesi di laurea triennale" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:BachelorThesis schemaOrg:Thesis XMetaDissPlusThesisLevel:bachelor" />
+      </category>
+      <category ID="magister_thesis">
+        <label xml:lang="de" text="Magisterarbeit" />
+        <label xml:lang="en" text="Magister thesis" />
+        <label xml:lang="it" text="Magisterarbeit" />
+        <label xml:lang="x-hosts" text="series standalone" />
+        <label xml:lang="x-mapping" text="marcgt:thesis diniPublType2022:MasterThesis schemaOrg:Thesis XMetaDissPlusThesisLevel:M.A." />
+      </category>
+    </category>
+    <category ID="interview">
+      <label xml:lang="de" text="Interview" />
+      <label xml:lang="en" text="Interview" />
+      <label xml:lang="it" text="Intervista" />
+      <label xml:lang="x-hosts" text="journal newspaper standalone" />
+      <label xml:lang="x-mapping" text="marcgt:interview diniPublType2022:Report schemaOrg:Report" />
+    </category>
+    <category ID="research_data">
+      <label xml:lang="de" text="Forschungsdaten" />
+      <label xml:lang="en" text="Research Data" />
+      <label xml:lang="it" text="Dati di ricerca" />
+      <label xml:lang="x-hosts" text="standalone" />
+      <label xml:lang="x-mapping" text="marcgt:database diniPublType2022:ResearchData schemaOrg:Dataset" />
+    </category>
+    <category ID="proceedings">
+      <label xml:lang="de" text="Konferenzband" />
+      <label xml:lang="en" text="Proceedings" />
+      <label xml:lang="it" text="Procedimento" />
+      <label xml:lang="x-hosts" text="series standalone" />
+      <label xml:lang="x-mapping" text="marcgt:conference_publication diniPublType2022:ConferenceProceedings schemaOrg:Book" />
+    </category>
+    <category ID="monograph">
+      <label xml:lang="de" text="Monografie" />
+      <label xml:lang="en" text="Monograph" />
+      <label xml:lang="x-hosts" text="series standalone" />
+    </category>
+    <category ID="poster">
+      <label xml:lang="de" text="Poster" />
+      <label xml:lang="en" text="Poster" />
+      <label xml:lang="it" text="Locandina" />
+      <label xml:lang="x-hosts" text="proceedings standalone" />
+      <label xml:lang="x-mapping" text="marcgt:technical_drawing diniPublType2022:ConferencePoster schemaOrg:PresentationDigitalDocument" />
+    </category>
+    <category ID="review">
+      <label xml:lang="de" text="Rezension" />
+      <label xml:lang="en" text="Review" />
+      <label xml:lang="it" text="Recensione" />
+      <label xml:lang="x-hosts" text="journal newspaper collection festschrift proceedings standalone" />
+      <label xml:lang="x-mapping" text="marcgt:article diniPublType2022:Recension schemaOrg:Review" />
+    </category>
+    <category ID="collection">
+      <label xml:lang="de" text="Sammelband" />
+      <label xml:lang="en" text="Collection" />
+      <label xml:lang="it" text="Compilazione" />
+      <label xml:lang="x-hosts" text="series standalone" />
+      <label xml:lang="x-mapping" text="marcgt:series diniPublType2022:EditedCollection schemaOrg:Book" />
+    </category>
+    <category ID="series">
+      <label xml:lang="de" text="Serie" />
+      <label xml:lang="en" text="Series" />
+      <label xml:lang="it" text="Collana" />
+      <label xml:lang="x-hosts" text="standalone" />
+      <label xml:lang="x-mapping" text="marcgt:series diniPublType2022:Other schemaOrg:BookSeries" />
+    </category>
+    <category ID="software">
+      <label xml:lang="de" text="Software" />
+      <label xml:lang="en" text="Software" />
+      <label xml:lang="x-hosts" text="standalone" />
+      <label xml:lang="x-mapping" text="marcgt:computer_program diniPublType2022:Software schemaOrg:SoftwareApplication" />
+    </category>
+    <category ID="other">
+      <label xml:lang="de" text="Sonstiges" />
+      <label xml:lang="en" text="Other" />
+    </category>
+    <category ID="journal">
+      <label xml:lang="de" text="Zeitschrift" />
+      <label xml:lang="en" text="Journal" />
+      <label xml:lang="it" text="Rivista" />
+      <label xml:lang="x-hosts" text="standalone" />
+      <label xml:lang="x-mapping" text="marcgt:journal diniPublType2022:Periodical schemaOrg:Periodical" />
+    </category>
+    <category ID="issue">
+      <label xml:lang="de" text="Zeitschriftenheft" />
+      <label xml:lang="en" text="Journal Issue" />
+      <label xml:lang="x-hosts" text="standalone journal series" />
+      <label xml:lang="x-mapping" text="marcgt:issue diniPublType2022:PeriodicalPart schemaOrg:PublicationIssue" />
+    </category>
+  </categories>
+</mycoreclass>
